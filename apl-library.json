@@ -1,0 +1,20 @@
+{
+  "name": "nacos_maintainer_sdk_python",
+  "package": "nacos-maintainer-sdk-python",
+  "version": "1.0.0",
+  "title": "مكتبة nacos_maintainer_sdk_python — مكتبة maintainer للغة APL للغة APL",
+  "description": "مكتبة maintainer للغة APL. كلمات عربية للغة APL تلف حزمة maintainer.",
+  "entry": "nacos_maintainer_sdk_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nacos-maintainer-sdk-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nacos_maintainer_sdk_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nacos_maintainer_sdk_python"
+}
