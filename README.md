@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nacos_maintainer_sdk_python للغة APL
 
 مكتبة maintainer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `maintainer`.
